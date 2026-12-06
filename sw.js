@@ -1,5 +1,5 @@
 /* 무지출 저금통 — 오프라인에서도 열리는 PWA */
-const CACHE = 'dandan-nospend-v4';
+const CACHE = 'dandan-nospend-v5';
 const ASSETS = [
   './',
   './index.html',

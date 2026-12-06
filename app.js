@@ -832,6 +832,7 @@
 
   async function saveCanvas(cv, filename) {
     var blob = await canvasBlob(cv);
+    window.__dbg && window.__dbg.push('blob:' + (blob ? blob.size : 0));
     if (!blob) { toast('이미지를 만들지 못했어요'); return; }
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
@@ -1012,11 +1013,15 @@
 
   el('shareBtn').addEventListener('click', async function () {
     try {
+      window.__dbg = ['click'];
       if (!lastCard || shareDirty) await renderShare();
+      window.__dbg.push('card:' + !!lastCard + ' dirty:' + shareDirty);
       if (!lastCard) { toast('카드를 만들지 못했어요 · 잠시 뒤 다시 눌러 주세요'); return; }
       var name = '무지출저금통_' + (shareMode === 'today' ? '오늘인증' : '누적자랑') + '_' + todayKey() + '.png';
       await shareCanvas(lastCard, name, caption());
+      window.__dbg.push('done');
     } catch (e) {
+      window.__dbg.push('err:' + (e && e.message));
       toast('카드 저장에 실패했어요 · ' + (e && e.message ? e.message : '다시 눌러 주세요'));
     }
   });
