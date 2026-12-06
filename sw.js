@@ -1,6 +1,6 @@
 /* 무지출 저금통 — 오프라인에서도 열리는 PWA
    HTML·JS는 네트워크 우선(업데이트가 바로 반영), 이미지는 캐시 우선 */
-const CACHE = 'dandan-nospend-v6';
+const CACHE = 'dandan-nospend-v7';
 const ASSETS = [
   './',
   './index.html',

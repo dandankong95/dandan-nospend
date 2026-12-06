@@ -532,7 +532,7 @@
 
     // 유리
     rr(ctx, left + jarW * 0.14, bodyTop, jarW * 0.72, bodyH, jarW * 0.14);
-    ctx.fillStyle = 'rgba(255,255,255,.72)';
+    ctx.fillStyle = 'rgba(250,255,252,.8)';
     ctx.fill();
     ctx.strokeStyle = 'rgba(44,59,53,.16)';
     ctx.lineWidth = Math.max(2, jarW * 0.018);
@@ -552,13 +552,28 @@
     g.addColorStop(1, '#FFD98F');
     ctx.fillStyle = g;
     ctx.fillRect(innerX, fy, innerW, fh + 6);
-    // 코인 원
-    ctx.fillStyle = 'rgba(255,255,255,.55)';
-    for (var i = 0; i < 5; i++) {
-      var cx = innerX + innerW * (0.16 + 0.17 * i);
-      var cy = fy - 2 + (i % 2) * 8;
-      ctx.beginPath(); ctx.arc(cx, cy, jarW * 0.022, 0, Math.PI * 2); ctx.fill();
+    // 코인 동그라미
+    var cr = innerW * 0.075;
+    var rowN = 0;
+    for (var cy0 = innerBottom - cr * 1.1; cy0 > fy + cr * 0.2; cy0 -= cr * 1.35) {
+      for (var cx0 = innerX + (rowN % 2 ? cr : cr * 2); cx0 < innerX + innerW; cx0 += cr * 2.05) {
+        ctx.beginPath();
+        ctx.arc(cx0, cy0, cr, 0, Math.PI * 2);
+        ctx.fillStyle = (Math.round(cx0 + cy0) % 3 === 0) ? 'rgba(255,232,175,.95)' : 'rgba(247,198,110,.95)';
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(198,141,30,.35)';
+        ctx.lineWidth = Math.max(1, cr * 0.14);
+        ctx.stroke();
+      }
+      rowN++;
     }
+    // 표면 동전
+    ctx.fillStyle = 'rgba(255,228,166,.95)';
+    ctx.beginPath();
+    ctx.ellipse(innerX + innerW * 0.62, fy, cr * 1.05, cr * 0.8, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(198,141,30,.35)';
+    ctx.stroke();
     // 유리 광
     ctx.fillStyle = 'rgba(255,255,255,.55)';
     rr(ctx, left + jarW * 0.24, bodyTop + jarH * 0.06, jarW * 0.05, bodyH * 0.56, jarW * 0.03);
@@ -629,7 +644,7 @@
 
     /* 프레임 */
     ctx.save();
-    ctx.fillStyle = 'rgba(255,255,255,.55)';
+    ctx.fillStyle = 'rgba(255,255,255,.42)';
     rr(ctx, 40, 40, W - 80, H - 80, 52);
     ctx.fill();
     ctx.strokeStyle = 'rgba(255,255,255,.95)';
@@ -717,7 +732,7 @@
     /* 레벨 */
     ctx.fillStyle = '#B98514';
     ctx.font = '400 30px ' + F_D;
-    ctx.fillText(lv.cur.e + '  Lv.' + (lv.idx + 1) + ' ' + lv.cur.t + '  ' + lv.cur.e, W / 2, 828);
+    ctx.fillText(lv.cur.e + '  Lv.' + (lv.idx + 1) + ' ' + lv.cur.t, W / 2, 828);
 
     /* 레벨 바 */
     ctx.save();
@@ -832,7 +847,6 @@
 
   async function saveCanvas(cv, filename) {
     var blob = await canvasBlob(cv);
-    window.__dbg && window.__dbg.push('blob:' + (blob ? blob.size : 0));
     if (!blob) { toast('이미지를 만들지 못했어요'); return; }
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
@@ -1013,15 +1027,11 @@
 
   el('shareBtn').addEventListener('click', async function () {
     try {
-      window.__dbg = ['click'];
       if (!lastCard || shareDirty) await renderShare();
-      window.__dbg.push('card:' + !!lastCard + ' dirty:' + shareDirty);
       if (!lastCard) { toast('카드를 만들지 못했어요 · 잠시 뒤 다시 눌러 주세요'); return; }
       var name = '무지출저금통_' + (shareMode === 'today' ? '오늘인증' : '누적자랑') + '_' + todayKey() + '.png';
       await shareCanvas(lastCard, name, caption());
-      window.__dbg.push('done');
     } catch (e) {
-      window.__dbg.push('err:' + (e && e.message));
       toast('카드 저장에 실패했어요 · ' + (e && e.message ? e.message : '다시 눌러 주세요'));
     }
   });
