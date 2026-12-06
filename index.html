@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>무지출 저금통 — 30일 무지출 챌린지 &amp; 소확행 저축 게임 | 단단콩</title>
+<meta name="description" content="오늘 참은 커피·배달·택시값을 원터치로 저금통에 쏙. 30일 무지출 챌린지, 무지출 도장 달력, 레벨·뱃지, '이 돈이면?' 환산, 인스타 스토리 인증 카드까지. 광고 없음·회원가입 없음, 기록은 내 폰에만 저장돼요.">
+<meta name="keywords" content="무지출 챌린지,무지출,저축 게임,소확행,커피값 아끼기,절약,가계부,저금통,짠테크,30일 챌린지,무지출 데이,절약 챌린지,돈 모으기">
+<meta name="author" content="단단콩">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dandankong95.github.io/dandan-nospend/">
+
+<!-- 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="무지출 저금통">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="무지출 저금통 — 오늘 참은 돈이 쌓여요">
+<meta property="og:description" content="커피·배달·택시값 참고 원터치 저축. 30일 무지출 챌린지, 도장 달력, 레벨·뱃지, 인스타 인증 카드. 광고 없음, 기록은 내 폰에만.">
+<meta property="og:url" content="https://dandankong95.github.io/dandan-nospend/">
+<meta property="og:image" content="https://dandankong95.github.io/dandan-nospend/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="무지출 저금통 — 30일 무지출 챌린지와 소확행 저축 게임">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="무지출 저금통 — 오늘 참은 돈이 쌓여요">
+<meta name="twitter:description" content="커피·배달·택시값 참고 원터치 저축. 30일 무지출 챌린지 · 도장 달력 · 인증 카드.">
+<meta name="twitter:image" content="https://dandankong95.github.io/dandan-nospend/og.png">
+
+<meta name="theme-color" content="#FFFCF4">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="무지출 저금통">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+
+<!-- 네이버 서치어드바이저 인증 코드를 여기에 넣습니다
+<meta name="naver-site-verification" content="">
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "무지출 저금통 — 30일 무지출 챌린지 & 소확행 저축 게임",
+  "url": "https://dandankong95.github.io/dandan-nospend/",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "커피·배달·택시값을 참은 만큼 원터치로 저금통에 쌓고, 30일 무지출 챌린지 도장·레벨·뱃지·인증 카드로 이어가는 무료 웹앱. 기록은 기기 안에만 저장됩니다.",
+  "author": { "@type": "Person", "name": "단단콩" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+
+<style>
+:root{
+  --cream:#FFFCF4;
+  --paper:#FFFFFF;
+  --mint-1:#E7F7EE;
+  --mint-2:#CBEEDC;
+  --mint:#3FA37B;
+  --mint-d:#2E8763;
+  --gold:#E9B23F;
+  --gold-2:#FFE4A3;
+  --gold-d:#B98514;
+  --ink:#2C3B35;
+  --ink2:#57695F;
+  --sub:#8A9B92;
+  --faint:#C6D3CB;
+  --line:rgba(44,59,53,.10);
+  --line2:rgba(44,59,53,.18);
+  --shadow:0 14px 34px rgba(63,116,94,.10);
+  --shadow-s:0 6px 16px rgba(63,116,94,.08);
+  --r:24px;
+  --nav-h:66px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:
+    radial-gradient(1100px 480px at 88% -8%, #FFF3D2 0%, rgba(255,243,210,0) 62%),
+    radial-gradient(900px 520px at -6% 4%, #E8F9EF 0%, rgba(232,249,239,0) 60%),
+    var(--cream);
+  color:var(--ink);
+  font-family:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  letter-spacing:-.01em;
+  min-height:100vh;
+  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 22px);
+}
+button,input,select{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:var(--mint-d)}
+h1,h2,h3,h4{margin:0;font-family:"Jua","Gowun Dodum",system-ui,sans-serif;font-weight:400;letter-spacing:-.02em}
+h2{font-size:20px}
+h3{font-size:18px}
+small{font-size:12.5px}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+
+/* ── 상단 ── */
+.top{
+  position:sticky;top:0;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;
+  background:linear-gradient(180deg, rgba(255,252,244,.96) 62%, rgba(255,252,244,.55));
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand-ico{
+  width:38px;height:38px;border-radius:13px;display:grid;place-items:center;font-size:19px;
+  background:linear-gradient(145deg,#FFF0C4,#FFD98F);
+  box-shadow:inset 0 0 0 1px rgba(185,133,20,.16), 0 4px 12px rgba(233,178,63,.22);
+  flex:0 0 auto;
+}
+.brand b{display:block;font-family:"Jua",sans-serif;font-size:15.5px;line-height:1.25;color:var(--ink)}
+.brand span{display:block;font-size:11.5px;color:var(--sub);line-height:1.3;margin-top:1px}
+.icon-btn{
+  width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-size:18px;
+  background:#fff;box-shadow:var(--shadow-s);border:1px solid rgba(44,59,53,.06);
+}
+.icon-btn:active{transform:scale(.95)}
+
+/* ── 카드 ── */
+.card{
+  background:var(--paper);
+  border-radius:var(--r);
+  box-shadow:var(--shadow);
+  border:1px solid rgba(44,59,53,.05);
+  padding:18px;
+  margin-bottom:14px;
+}
+.tab{display:none;animation:fade .28s ease}
+.tab.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ── 히어로 ── */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(240px 160px at 92% 0%, #FFF4D6 0%, rgba(255,244,214,0) 70%),
+    radial-gradient(260px 180px at 0% 100%, #E9F9F0 0%, rgba(233,249,240,0) 72%),
+    #fff;
+  padding:16px 16px 14px;
+}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.challenge{display:flex;align-items:center;gap:11px}
+.ring{width:60px;height:60px;flex:0 0 auto}
+.ring .track{stroke:#EDF4F0;stroke-width:7;fill:none}
+.ring .bar{stroke:var(--mint);stroke-width:7;fill:none;stroke-linecap:round;transition:stroke-dashoffset .6s ease}
+.challenge-txt small{display:block;font-size:11px;color:var(--sub);line-height:1.2}
+.challenge-txt b{display:block;font-family:"Jua",sans-serif;font-size:19px;line-height:1.2}
+.challenge-txt span{display:block;font-size:11.5px;color:var(--mint-d);line-height:1.3}
+.level-chip{
+  font-size:11.5px;color:var(--gold-d);background:#FFF7E2;border:1px solid #F5E2AF;
+  padding:6px 10px;border-radius:100px;white-space:nowrap;font-weight:600;
+}
+.jar-wrap{display:flex;align-items:center;gap:8px;margin-top:4px}
+.jar-svg{width:132px;height:120px;flex:0 0 auto;display:block}
+.jar-shadow{fill:rgba(63,116,94,.10)}
+.jar-fill{transition:y .7s cubic-bezier(.22,1,.36,1), height .7s cubic-bezier(.22,1,.36,1)}
+.jar-glass{fill:rgba(255,255,255,.5);stroke:rgba(44,59,53,.16);stroke-width:2.4}
+.jar-shine{fill:rgba(255,255,255,.85)}
+.jar-lid{fill:#8FD3B2;stroke:#5CB391;stroke-width:2}
+.jar-meta{flex:1;min-width:0}
+.jar-meta small{display:block;font-size:11.5px;color:var(--sub)}
+.jar-meta b{display:block;font-family:"Jua",sans-serif;font-size:25px;line-height:1.25;color:var(--ink)}
+.jar-meta .bar{height:9px;border-radius:100px;background:#EEF5F1;overflow:hidden;margin:7px 0 5px}
+.jar-meta .bar i{display:block;height:100%;width:0;border-radius:100px;background:linear-gradient(90deg,#8FD3B2,#3FA37B);transition:width .7s cubic-bezier(.22,1,.36,1)}
+.jar-meta span{font-size:11.5px;color:var(--sub)}
+
+/* ── 오늘 ── */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin:18px 4px 9px}
+.sec-head h2{font-size:19px}
+.sec-head .big{font-family:"Jua",sans-serif;font-size:24px;color:var(--mint-d);line-height:1}
+.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.qi{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;gap:9px;text-align:left;
+  padding:11px 11px;border-radius:17px;background:#fff;
+  border:1px solid rgba(44,59,53,.07);box-shadow:var(--shadow-s);
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.qi:active{transform:scale(.97);box-shadow:none}
+.qi .e{font-size:21px;line-height:1;flex:0 0 auto}
+.qi .t{min-width:0}
+.qi .t b{display:block;font-size:13px;font-weight:400;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qi .t span{display:block;font-size:11.5px;color:var(--gold-d);font-family:"Jua",sans-serif}
+.qi::after{
+  content:"+";position:absolute;right:9px;top:50%;transform:translateY(-50%);
+  width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:var(--mint-1);color:var(--mint-d);font-family:"Jua",sans-serif;font-size:15px;
+}
+.qi .t{padding-right:24px}
+
+.custom{display:flex;gap:7px;margin-top:9px}
+.custom input{
+  min-width:0;background:#fff;border:1px solid var(--line2);border-radius:13px;
+  padding:11px 12px;font-size:14px;outline:none;
+}
+.custom input:focus{border-color:var(--mint);box-shadow:0 0 0 3px rgba(63,163,123,.13)}
+.custom #cusName{flex:1.25}
+.custom #cusAmt{flex:.9}
+.custom button{
+  flex:0 0 auto;padding:0 15px;border-radius:13px;background:var(--ink);color:#fff;
+  font-family:"Jua",sans-serif;font-size:14.5px;
+}
+.custom button:active{transform:scale(.96)}
+
+.today-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.today-list li{
+  display:flex;align-items:center;gap:9px;background:#FBFDFB;border:1px solid rgba(44,59,53,.06);
+  border-radius:13px;padding:8px 10px;animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.today-list .e{font-size:17px}
+.today-list .n{flex:1;min-width:0}
+.today-list .n b{display:block;font-size:13.5px;font-weight:400;line-height:1.3}
+.today-list .n small{color:var(--sub);font-size:11px}
+.today-list strong{font-family:"Jua",sans-serif;font-size:15px;color:var(--mint-d);font-weight:400}
+.today-list .del{width:26px;height:26px;border-radius:9px;color:var(--faint);font-size:13px;display:grid;place-items:center}
+.today-list .del:active{background:#F2F4F3;color:var(--sub)}
+.empty{
+  margin-top:12px;padding:16px 14px;border-radius:16px;background:#FBFDFB;
+  border:1px dashed var(--line2);color:var(--sub);font-size:13px;text-align:center;line-height:1.6;
+}
+
+.stamp-btn{
+  width:100%;margin-top:14px;display:flex;align-items:center;gap:12px;text-align:left;
+  padding:14px 16px;border-radius:18px;
+  background:linear-gradient(135deg,#F0FBF5,#E4F7ED);
+  border:1.6px dashed #9ED9BE;color:var(--ink);
+  transition:transform .12s ease;
+}
+.stamp-btn:active{transform:scale(.985)}
+.stamp-btn .si{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+  background:#fff;border:1.6px solid #CDEBDB;color:#B9D8C8;font-size:19px;
+  transition:all .25s ease;
+}
+.stamp-btn b{display:block;font-family:"Jua",sans-serif;font-size:16.5px;line-height:1.3}
+.stamp-btn small{display:block;font-size:12px;color:var(--sub)}
+.stamp-btn.on{
+  background:linear-gradient(135deg,#3FA37B,#2E8763);border:1.6px solid #2E8763;color:#fff;
+  box-shadow:0 10px 22px rgba(46,135,99,.26);
+}
+.stamp-btn.on .si{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.5);color:#fff;transform:rotate(-8deg) scale(1.04)}
+.stamp-btn.on small{color:rgba(255,255,255,.85)}
+
+.sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.sum3 div{background:#FBFDFB;border:1px solid rgba(44,59,53,.06);border-radius:15px;padding:10px 8px;text-align:center}
+.sum3 b{display:block;font-family:"Jua",sans-serif;font-size:19px;line-height:1.2;color:var(--ink)}
+.sum3 span{display:block;font-size:11px;color:var(--sub);margin-top:2px}
+
+/* ── 달력 ── */
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.cal-head b{font-family:"Jua",sans-serif;font-size:18px}
+.cal-head button{width:36px;height:36px;border-radius:12px;background:#FBFDFB;border:1px solid var(--line);font-size:18px;color:var(--ink2);display:grid;place-items:center}
+.cal-dow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:6px}
+.cal-dow span{text-align:center;font-size:11px;color:var(--sub)}
+.cal-dow span:first-child{color:#D9888A}
+.cal-dow span:last-child{color:#7FA6D9}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cell{
+  position:relative;min-height:52px;border-radius:12px;background:#FBFDFB;
+  border:1px solid rgba(44,59,53,.05);padding:5px 3px 4px;text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+}
+.cell.blank{background:transparent;border:0}
+.cell .d{font-size:12px;color:var(--ink2);line-height:1.4}
+.cell.today{border:1.6px solid var(--mint);background:#F2FBF6}
+.cell.today .d{color:var(--mint-d);font-weight:700}
+.cell.stamp{background:linear-gradient(160deg,#EAF9F1,#D9F2E5);border-color:#BCE6D2}
+.cell.stamp .d{color:var(--mint-d)}
+.cell.future{opacity:.45}
+.cell .mk{font-size:9.5px;line-height:1.2;color:var(--mint-d);font-family:"Jua",sans-serif;margin-top:1px}
+.cell .amt{font-size:9px;line-height:1.2;color:var(--gold-d);margin-top:auto}
+.cell .stampdot{
+  width:16px;height:16px;border-radius:50%;background:var(--mint);color:#fff;
+  display:grid;place-items:center;font-size:9px;margin-top:2px;
+}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:11.5px;color:var(--sub)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:4px;margin-right:4px;vertical-align:-1px}
+.month-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.month-sum b{display:block;font-family:"Jua",sans-serif;font-size:19px;color:var(--ink)}
+.month-sum span{display:block;font-size:11px;color:var(--sub)}
+.month-sum div+div{border-left:1px solid var(--line)}
+
+/* ── 성장 ── */
+.level-card{background:linear-gradient(150deg,#FFFDF6,#F1FAF4 62%,#E9F7EF);text-align:center;padding:20px 18px 18px}
+.level-emoji{font-size:46px;line-height:1;filter:drop-shadow(0 6px 10px rgba(185,133,20,.16))}
+.level-card h2{font-size:23px;margin-top:6px}
+.level-card .lv{font-size:12px;color:var(--gold-d);background:#FFF5DA;border:1px solid #F3E0A9;border-radius:100px;padding:3px 10px;display:inline-block;margin-bottom:2px}
+.lvbar{height:11px;border-radius:100px;background:#EDF5F0;overflow:hidden;margin:14px 0 7px}
+.lvbar i{display:block;height:100%;width:0;border-radius:100px;background:linear-gradient(90deg,#FFD98F,#E9B23F);transition:width .7s ease}
+.level-card p{margin:0;font-size:12.5px;color:var(--ink2)}
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.badge{text-align:center;padding:9px 3px 8px;border-radius:14px;background:#FBFDFB;border:1px solid rgba(44,59,53,.06)}
+.badge .be{font-size:22px;line-height:1.2;display:block}
+.badge .bn{display:block;font-size:9.5px;line-height:1.3;color:var(--ink2);margin-top:3px;word-break:keep-all}
+.badge.locked{opacity:.42;filter:grayscale(.9)}
+.badge.got{background:linear-gradient(160deg,#FFF9E9,#FFF1CE);border-color:#F3E2B4}
+.badge.got .be{filter:drop-shadow(0 3px 5px rgba(185,133,20,.18))}
+.badge .bd{display:block;font-size:9px;color:var(--gold-d);margin-top:2px}
+.equiv{display:grid;gap:8px;margin-top:12px}
+.eq{display:flex;align-items:center;gap:10px;background:#FBFDFB;border:1px solid rgba(44,59,53,.06);border-radius:14px;padding:10px 12px}
+.eq .ee{font-size:20px;flex:0 0 auto}
+.eq .en{flex:1;min-width:0}
+.eq .en b{display:block;font-size:13.5px;font-weight:400;line-height:1.3}
+.eq .en span{display:block;font-size:11px;color:var(--sub)}
+.eq .ec{font-family:"Jua",sans-serif;font-size:17px;color:var(--mint-d);white-space:nowrap}
+.eq.zero .ec{color:var(--faint);font-size:13px}
+.eq.hit{background:linear-gradient(160deg,#F4FCF7,#EAF8F0);border-color:#D3EEDF}
+
+/* ── 공유 ── */
+.seg{display:flex;gap:6px;background:#F3F7F4;border-radius:14px;padding:4px;margin-bottom:14px}
+.seg button{flex:.5;padding:9px 0;border-radius:11px;font-size:13px;color:var(--ink2);font-family:"Jua",sans-serif}
+.seg button.on{background:#fff;color:var(--mint-d);box-shadow:0 3px 10px rgba(63,116,94,.12)}
+#cardPreview{width:100%;border-radius:18px;display:block;background:#F3F7F4;box-shadow:var(--shadow)}
+.btn{width:100%;border-radius:15px;padding:14px;font-family:"Jua",sans-serif;font-size:15.5px;display:flex;align-items:center;justify-content:center;gap:7px}
+.btn.main{background:linear-gradient(135deg,#3FA37B,#2E8763);color:#fff;box-shadow:0 10px 22px rgba(46,135,99,.24)}
+.btn.ghost{background:#F3F7F4;color:var(--ink2);margin-top:8px}
+.btn:active{transform:scale(.985)}
+.hint{font-size:11.5px;color:var(--sub);text-align:center;margin:9px 0 0;line-height:1.6}
+
+/* ── 수익 연결 ── */
+.cta{padding:18px 16px 16px;background:linear-gradient(160deg,#FFFDF6,#FFF7E6);border:1px solid #F5E8C6}
+.cta .tag{font-size:10.5px;color:var(--gold-d);background:#fff;border:1px solid #F3E2B4;border-radius:100px;padding:3px 9px;display:inline-block}
+.cta h3{font-size:17px;margin:9px 0 3px}
+.cta p{margin:0 0 12px;font-size:12.5px;color:var(--ink2);line-height:1.65}
+.cta-row{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:15px;background:#fff;border:1px solid rgba(44,59,53,.06);margin-bottom:8px;text-decoration:none;color:var(--ink)}
+.cta-row .ce{font-size:20px;flex:0 0 auto}
+.cta-row .cn{flex:1;min-width:0}
+.cta-row .cn b{display:block;font-size:13.5px;font-weight:400;line-height:1.35}
+.cta-row .cn span{display:block;font-size:11px;color:var(--sub)}
+.cta-row .cp{font-family:"Jua",sans-serif;font-size:13.5px;color:var(--gold-d);white-space:nowrap}
+.cta-row .ar{color:var(--faint);font-size:13px;margin-left:2px}
+.cta-note{font-size:10.5px;color:var(--sub);margin:8px 0 0;line-height:1.6}
+
+/* ── 하단 내비 ── */
+.nav{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  display:flex;justify-content:space-around;align-items:flex-start;
+  max-width:520px;margin:0 auto;
+  padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid rgba(44,59,53,.07);
+  box-shadow:0 -8px 24px rgba(63,116,94,.06);
+}
+.nav button{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;
+  padding:5px 0;border-radius:13px;color:var(--sub);font-size:10.5px;
+  transition:color .2s ease;
+}
+.nav button .ni{font-size:20px;line-height:1.25;filter:grayscale(.5);opacity:.75;transition:all .2s ease}
+.nav button.on{color:var(--mint-d);font-weight:700}
+.nav button.on .ni{filter:none;opacity:1;transform:translateY(-1px)}
+
+/* ── 토스트·오버레이 ── */
+.toast{
+  position:fixed;left:50%;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 18px);
+  transform:translate(-50%,14px);z-index:60;
+  background:rgba(44,59,53,.94);color:#fff;font-size:13px;line-height:1.45;
+  padding:11px 16px;border-radius:14px;max-width:86vw;text-align:center;
+  opacity:0;pointer-events:none;transition:all .28s ease;
+  box-shadow:0 12px 28px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sheet{
+  position:fixed;inset:0;z-index:70;display:none;
+  background:rgba(30,42,36,.42);backdrop-filter:blur(2px);
+  align-items:flex-end;justify-content:center;
+}
+.sheet.show{display:flex;animation:fade .2s ease}
+.sheet-box{
+  width:100%;max-width:520px;background:var(--cream);border-radius:24px 24px 0 0;
+  padding:20px 18px calc(22px + env(safe-area-inset-bottom,0px));
+  animation:up .28s cubic-bezier(.22,1,.36,1);
+  max-height:88vh;overflow:auto;
+}
+@keyframes up{from{transform:translateY(24px)}to{transform:none}}
+.sheet-box h3{font-size:19px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between}
+.sheet-box h3 button{font-size:18px;color:var(--sub);width:32px;height:32px;border-radius:10px}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:12px;color:var(--sub);margin-bottom:5px}
+.field input{
+  width:100%;padding:12px;border-radius:13px;border:1px solid var(--line2);background:#fff;outline:none;font-size:14.5px;
+}
+.field input:focus{border-color:var(--mint)}
+.sheet-box .btn{margin-top:4px}
+.danger{color:#C0576C;background:#FFF0F2;border:1px solid #F6D9DE}
+.foot{text-align:center;font-size:11px;color:var(--faint);line-height:1.7;padding:6px 10px 4px}
+.coin-fly{
+  position:fixed;z-index:65;pointer-events:none;font-family:"Jua",sans-serif;
+  font-size:17px;color:var(--mint-d);text-shadow:0 1px 0 #fff;
+  animation:coinFly .9s cubic-bezier(.2,.7,.3,1) forwards;
+}
+@keyframes coinFly{
+  0%{opacity:0;transform:translate(-50%,0) scale(.9)}
+  18%{opacity:1;transform:translate(-50%,-10px) scale(1.06)}
+  100%{opacity:0;transform:translate(-50%,-62px) scale(1)}
+}
+::selection{background:#CBEEDC}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
+}
+@media (min-width:480px){
+  .quick{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="brand-ico" aria-hidden="true">💰</div>
+    <div>
+      <b>무지출 저금통</b>
+      <span id="topDate">단단콩 · 오늘도 조금씩</span>
+    </div>
+  </div>
+  <button class="icon-btn" id="openSettings" aria-label="설정">⚙️</button>
+</header>
+
+<main class="wrap">
+
+  <!-- ══ 오늘 ══ -->
+  <section class="tab active" id="tab-today" aria-label="오늘">
+
+    <div class="card hero">
+      <div class="hero-top">
+        <div class="challenge">
+          <svg class="ring" viewBox="0 0 60 60" aria-hidden="true">
+            <circle class="track" cx="30" cy="30" r="25"></circle>
+            <circle class="bar" id="ringBar" cx="30" cy="30" r="25"
+              stroke-dasharray="157.08" stroke-dashoffset="157.08"
+              transform="rotate(-90 30 30)"></circle>
+          </svg>
+          <div class="challenge-txt">
+            <small>30일 무지출 챌린지</small>
+            <b id="dayNum">1일차</b>
+            <span id="dayLeft">29일 남았어요</span>
+          </div>
+        </div>
+        <div class="level-chip" id="levelChip">Lv.1 새싹 저금통</div>
+      </div>
+
+      <div class="jar-wrap">
+        <svg class="jar-svg" viewBox="0 0 220 200" role="img" aria-label="저금통">
+          <defs>
+            <linearGradient id="gCoin" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#E9B23F"/>
+              <stop offset="1" stop-color="#FFD98F"/>
+            </linearGradient>
+            <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/>
+              <stop offset="1" stop-color="#F3FBF6" stop-opacity=".5"/>
+            </linearGradient>
+            <clipPath id="jarClip">
+              <path d="M56 46 h108 a13 13 0 0 1 13 13 v110 a27 27 0 0 1 -27 27 h-80 a27 27 0 0 1 -27 -27 v-110 a13 13 0 0 1 13 -13 z"/>
+            </clipPath>
+          </defs>
+          <ellipse class="jar-shadow" cx="110" cy="192" rx="62" ry="7"/>
+          <g clip-path="url(#jarClip)">
+            <rect x="40" y="40" width="140" height="160" fill="url(#gGlass)"/>
+            <rect class="jar-fill" id="jarFill" x="40" y="180" width="140" height="0" fill="url(#gCoin)" opacity=".92"/>
+            <g opacity=".55" fill="#fff">
+              <circle cx="80" cy="168" r="7"/><circle cx="112" cy="176" r="6"/>
+              <circle cx="142" cy="164" r="7"/><circle cx="96" cy="150" r="5"/>
+            </g>
+            <rect x="70" y="52" width="11" height="96" rx="6" fill="#fff" opacity=".55"/>
+          </g>
+          <path class="jar-glass" d="M56 46 h108 a13 13 0 0 1 13 13 v110 a27 27 0 0 1 -27 27 h-80 a27 27 0 0 1 -27 -27 v-110 a13 13 0 0 1 13 -13 z"/>
+          <rect class="jar-lid" x="50" y="34" width="120" height="18" rx="9"/>
+          <rect x="88" y="40" width="44" height="6" rx="3" fill="#5CB391" opacity=".55"/>
+        </svg>
+        <div class="jar-meta">
+          <small>이번 달 저금통</small>
+          <b id="monthSaved">0원</b>
+          <div class="bar" aria-hidden="true"><i id="goalBar"></i></div>
+          <span id="goalTxt">목표 100,000원 · 0%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <h2>오늘 아낀 돈</h2>
+      <span class="big" id="todaySaved">0원</span>
+    </div>
+    <div class="quick" id="quickGrid"></div>
+
+    <div class="custom">
+      <input id="cusName" type="text" maxlength="16" placeholder="직접 입력 (예: 택시비)" aria-label="아낀 항목 이름">
+      <input id="cusAmt" type="text" inputmode="numeric" placeholder="금액" aria-label="아낀 금액">
+      <button id="cusAdd" type="button">+ 담기</button>
+    </div>
+
+    <ul class="today-list" id="todayList"></ul>
+    <div class="empty" id="todayEmpty">오늘 참은 게 아직 없어요.<br>위에서 하나 눌러 저금통에 쏙 넣어 볼까요?</div>
+
+    <button class="stamp-btn" id="stampBtn" type="button">
+      <span class="si" id="stampIco" aria-hidden="true">✔</span>
+      <span>
+        <b id="stampTitle">오늘 무지출 성공!</b>
+        <small id="stampSub">눌러서 오늘 도장 찍기</small>
+      </span>
+    </button>
+
+    <div class="sum3">
+      <div><b id="sumStreak">0일</b><span>연속 무지출</span></div>
+      <div><b id="sumMonthDays">0일</b><span>이번 달 무지출</span></div>
+      <div><b id="sumTotal">0원</b><span>누적 절약</span></div>
+    </div>
+
+    <div class="card cta" style="margin-top:16px">
+      <span class="tag">단단콩의 디지털 상품</span>
+      <h3>아낀 돈, 기록으로 이어 가기</h3>
+      <p>무지출로 모은 돈을 쓰임새 있게 관리하고 싶다면 — 제가 만든 가계부와 노션 대시보드를 봐 주세요.</p>
+      <a class="cta-row" href="https://www.latpeed.com/products/WmxTd" target="_blank" rel="noopener">
+        <span class="ce">📒</span>
+        <span class="cn"><b>2027 만년형 가계부·플래너 7종 풀세트</b><span>매일 쓰는 데일리·먼슬리·가계부 2027</span></span>
+        <span class="cp">5,000원</span><span class="ar">›</span>
+      </a>
+      <a class="cta-row" href="https://www.latpeed.com/products/dc31H" target="_blank" rel="noopener">
+        <span class="ce">🗂️</span>
+        <span class="cn"><b>2027 N잡러·수익화 노션 대시보드</b><span>수입·체험단·루틴을 한 장에 정리</span></span>
+        <span class="cp">8,900원</span><span class="ar">›</span>
+      </a>
+      <a class="cta-row" href="https://blog.naver.com/honeydandan" target="_blank" rel="noopener">
+        <span class="ce">🍯</span>
+        <span class="cn"><b>단단한 일상 꿀머니</b><span>돈 모으는 소소한 꿀팁을 매일</span></span>
+        <span class="cp">블로그</span><span class="ar">›</span>
+      </a>
+      <p class="cta-note">위 링크는 단단콩이 직접 만든 상품·블로그예요. 이 앱에는 광고가 없고, 기록은 어디에도 보내지 않아요.</p>
+    </div>
+    <p class="foot">단단콩 · 무지출 저금통<br>기록은 이 폰(브라우저)에만 저장돼요</p>
+  </section>
+
+  <!-- ══ 달력 ══ -->
+  <section class="tab" id="tab-cal" aria-label="달력">
+    <div class="card">
+      <div class="cal-head">
+        <button id="calPrev" type="button" aria-label="이전 달">‹</button>
+        <b id="calTitle">2026년 12월</b>
+        <button id="calNext" type="button" aria-label="다음 달">›</button>
+      </div>
+      <div class="cal-dow"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="legend">
+        <span><i style="background:#D9F2E5;border:1px solid #BCE6D2"></i>무지출 도장</span>
+        <span><i style="background:#F2FBF6;border:1.5px solid #3FA37B"></i>오늘</span>
+        <span style="color:var(--gold-d)">숫자는 그날 아낀 돈</span>
+      </div>
+    </div>
+
+    <div class="card month-sum" id="monthSum"></div>
+
+    <div class="card">
+      <h3>이번 달 목표</h3>
+      <p style="margin:6px 0 10px;font-size:12.5px;color:var(--ink2)" id="calGoalTxt">목표 100,000원</p>
+      <div class="lvbar" style="margin:0"><i id="calGoalBar" style="background:linear-gradient(90deg,#8FD3B2,#3FA37B)"></i></div>
+      <button class="btn ghost" id="calGoalEdit" type="button" style="margin-top:12px">목표 금액 바꾸기</button>
+    </div>
+    <p class="foot">도장은 '오늘 무지출 성공'을 누른 날에 찍혀요.<br>아낀 돈만 적어도 기록은 남아요.</p>
+  </section>
+
+  <!-- ══ 성장 ══ -->
+  <section class="tab" id="tab-grow" aria-label="성장">
+    <div class="card level-card">
+      <div class="level-emoji" id="lvlEmoji" aria-hidden="true">🌱</div>
+      <span class="lv" id="lvlNo">Lv.1</span>
+      <h2 id="lvlTitle">새싹 저금통</h2>
+      <div class="lvbar" aria-hidden="true"><i id="lvlBar"></i></div>
+      <p id="lvlNext">다음 레벨까지 10,000원</p>
+    </div>
+
+    <div class="card">
+      <h3>모은 뱃지 <span id="badgeCount" style="font-family:'Gowun Dodum';font-size:12px;color:var(--sub)"></span></h3>
+      <div class="badges" id="badgeGrid"></div>
+    </div>
+
+    <div class="card">
+      <h3>이 돈이면?</h3>
+      <p style="margin:4px 0 0;font-size:12.5px;color:var(--ink2)">지금까지 아낀 <b id="equivTotal" style="font-family:'Jua';color:var(--mint-d);font-weight:400">0원</b>으로 살 수 있는 것들이에요.</p>
+      <div class="equiv" id="equivList"></div>
+    </div>
+
+    <div class="card">
+      <h3>레벨 로드맵</h3>
+      <div class="equiv" id="roadmap" style="margin-top:10px"></div>
+    </div>
+    <p class="foot">레벨은 누적 절약 금액으로 올라가요.<br>금액을 크게 잡아도, 작게 잡아도 다 내 기록이에요.</p>
+  </section>
+
+  <!-- ══ 공유 ══ -->
+  <section class="tab" id="tab-share" aria-label="공유">
+    <div class="card">
+      <div class="seg" role="tablist">
+        <button type="button" class="on" data-mode="today" role="tab" aria-selected="true">오늘 인증</button>
+        <button type="button" data-mode="total" role="tab" aria-selected="false">누적 자랑</button>
+      </div>
+      <img id="cardPreview" alt="인스타 스토리용 인증 카드 미리보기 (1080×1350)" width="1080" height="1350">
+      <p class="hint">1080×1350 · 인스타 스토리·피드에 딱 맞는 크기예요.</p>
+      <button class="btn main" id="shareBtn" type="button" style="margin-top:12px">📲 카드 저장 · 공유하기</button>
+      <button class="btn ghost" id="copyBtn" type="button">문구 복사하기</button>
+      <p class="hint">아이폰은 공유 창에서 '이미지 저장', 안드로이드는 사진첩에 저장돼요.</p>
+    </div>
+
+    <div class="card cta">
+      <span class="tag">같이 아끼기</span>
+      <h3>친구에게 챌린지 보내기</h3>
+      <p>이 앱 링크를 보내면 친구도 바로 시작할 수 있어요. 서로 도장 개수로 자랑해 보세요.</p>
+      <button class="btn ghost" id="shareAppBtn" type="button" style="background:#fff;border:1px solid rgba(44,59,53,.08)">🔗 앱 링크 공유하기</button>
+    </div>
+    <p class="foot">광고 없음 · 회원가입 없음 · 기록은 내 폰에만<br>단단콩이 만든 무료 미니 웹앱</p>
+  </section>
+
+</main>
+
+<nav class="nav" role="tablist" aria-label="메뉴">
+  <button type="button" class="on" data-tab="today" aria-selected="true"><span class="ni">🐷</span>오늘</button>
+  <button type="button" data-tab="cal" aria-selected="false"><span class="ni">📅</span>달력</button>
+  <button type="button" data-tab="grow" aria-selected="false"><span class="ni">🌱</span>성장</button>
+  <button type="button" data-tab="share" aria-selected="false"><span class="ni">📸</span>공유</button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <h3 id="sheetTitle">설정 <button type="button" id="closeSheet" aria-label="닫기">✕</button></h3>
+    <div class="field">
+      <label for="setStart">챌린지 시작일</label>
+      <input type="date" id="setStart">
+    </div>
+    <div class="field">
+      <label for="setGoal">이번 달 저축 목표 (원)</label>
+      <input type="text" id="setGoal" inputmode="numeric" placeholder="100000">
+    </div>
+    <button class="btn main" id="saveSettings" type="button">저장하기</button>
+    <button class="btn ghost" id="exportBtn" type="button">기록 백업 파일로 내려받기</button>
+    <button class="btn ghost danger" id="resetBtn" type="button">모든 기록 지우기</button>
+    <p class="hint">기록은 서버로 가지 않고 이 브라우저에만 저장돼요. 브라우저 기록을 지우거나 다른 기기로 바꾸면 사라지니, 가끔 백업해 두세요.</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
