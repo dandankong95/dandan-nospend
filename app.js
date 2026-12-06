@@ -299,7 +299,7 @@
     el('goalBar').style.width = (pct * 100).toFixed(1) + '%';
     el('goalTxt').textContent = '목표 ' + won(S.goal) + ' · ' + Math.round(pct * 100) + '%';
 
-    var fillH = pct * 128;
+    var fillH = pct * 118;
     var fill = el('jarFill');
     fill.setAttribute('height', fillH.toFixed(1));
     fill.setAttribute('y', (180 - fillH).toFixed(1));
