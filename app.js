@@ -809,8 +809,29 @@
       + '\n#무지출챌린지 #짠테크 #소확행저축 #단단콩';
   }
 
+  function dataUrlBlob(cv) {
+    var s = cv.toDataURL('image/png');
+    var bin = atob(s.split(',')[1] || '');
+    var arr = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+    return new Blob([arr], { type: 'image/png' });
+  }
+
+  function canvasBlob(cv) {
+    return new Promise(function (resolve) {
+      var settled = false;
+      function finish(b) { if (settled) return; settled = true; clearTimeout(timer); resolve(b || dataUrlBlob(cv)); }
+      var timer = setTimeout(function () { finish(null); }, 1500);
+      try {
+        cv.toBlob(function (b) { finish(b); }, 'image/png');
+      } catch (e) {
+        finish(null);
+      }
+    });
+  }
+
   async function saveCanvas(cv, filename) {
-    var blob = await new Promise(function (res) { cv.toBlob(res, 'image/png'); });
+    var blob = await canvasBlob(cv);
     if (!blob) { toast('이미지를 만들지 못했어요'); return; }
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
@@ -821,7 +842,7 @@
   }
 
   async function shareCanvas(cv, filename, text) {
-    var blob = await new Promise(function (res) { cv.toBlob(res, 'image/png'); });
+    var blob = await canvasBlob(cv);
     if (!blob) { toast('이미지를 만들지 못했어요'); return; }
     var file = null;
     try { file = new File([blob], filename, { type: 'image/png' }); } catch (e) {}
