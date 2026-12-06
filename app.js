@@ -990,10 +990,14 @@
   });
 
   el('shareBtn').addEventListener('click', async function () {
-    if (!lastCard || shareDirty) await renderShare();
-    if (!lastCard) return;
-    var name = '무지출저금통_' + (shareMode === 'today' ? '오늘인증' : '누적자랑') + '_' + todayKey() + '.png';
-    await shareCanvas(lastCard, name, caption());
+    try {
+      if (!lastCard || shareDirty) await renderShare();
+      if (!lastCard) { toast('카드를 만들지 못했어요 · 잠시 뒤 다시 눌러 주세요'); return; }
+      var name = '무지출저금통_' + (shareMode === 'today' ? '오늘인증' : '누적자랑') + '_' + todayKey() + '.png';
+      await shareCanvas(lastCard, name, caption());
+    } catch (e) {
+      toast('카드 저장에 실패했어요 · ' + (e && e.message ? e.message : '다시 눌러 주세요'));
+    }
   });
   el('copyBtn').addEventListener('click', function () { copyText(caption()); });
   el('shareAppBtn').addEventListener('click', function () {
