@@ -77,9 +77,9 @@
   var DOW = ['일', '월', '화', '수', '목', '금', '토'];
   function dateLabel(d) { return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + DOW[d.getDay()] + '요일'; }
   function shortWon(n) {
-    if (n >= 10000) { var m = n / 10000; return '+ ' + (m >= 10 ? Math.round(m) : Math.round(m * 10) / 10) + '만'; }
-    if (n >= 1000) { var k = n / 1000; return '+ ' + (Math.round(k * 10) / 10) + '천'; }
-    return n > 0 ? '+ ' + n : '';
+    if (n >= 10000) { var m = n / 10000; return (m >= 10 ? Math.round(m) : Math.round(m * 10) / 10) + '만'; }
+    if (n >= 1000) { var k = n / 1000; return (Math.round(k * 10) / 10) + '천'; }
+    return n > 0 ? String(n) : '';
   }
 
   /* ── 상태 ── */
@@ -673,15 +673,15 @@
     var amtW = ctx.measureText(amtTxt).width;
     var wonW = 0;
     ctx.save();
-    ctx.font = '400 54px ' + F_D;
+    ctx.font = '400 46px ' + F_D;
     wonW = ctx.measureText('원').width;
     ctx.restore();
     var startX = W / 2 - (amtW + wonW + 8) / 2;
     ctx.textAlign = 'left';
     ctx.font = '400 ' + size + 'px ' + F_D;
     ctx.fillText(amtTxt, startX, 452);
-    ctx.font = '400 54px ' + F_D;
-    ctx.fillText('원', startX + amtW + 8, 492);
+    ctx.font = '400 46px ' + F_D;
+    ctx.fillText('원', startX + amtW + 10, 470);
     ctx.textAlign = 'center';
 
     ctx.fillStyle = 'rgba(87,105,95,.85)';
@@ -825,7 +825,8 @@
     if (!blob) { toast('이미지를 만들지 못했어요'); return; }
     var file = null;
     try { file = new File([blob], filename, { type: 'image/png' }); } catch (e) {}
-    if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+    var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+    if (file && touch && navigator.canShare && navigator.canShare({ files: [file] })) {
       try {
         await navigator.share({ files: [file], text: text });
         return;
