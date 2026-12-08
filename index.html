@@ -349,6 +349,32 @@ small{font-size:12.5px}
 .cta-row .ar{color:var(--faint);font-size:13px;margin-left:2px}
 .cta-note{font-size:10.5px;color:var(--sub);margin:8px 0 0;line-height:1.6}
 
+/* ── 아틀리에 달빛 CTA ── */
+.dalbit{position:relative;display:block;overflow:hidden;text-decoration:none;color:#FFF7E8;
+  margin:18px 0 4px;padding:17px 16px 15px;border-radius:22px;
+  background:
+    radial-gradient(130% 120% at 102% -8%, rgba(247,214,142,.34), rgba(247,214,142,0) 58%),
+    linear-gradient(152deg,#241E38 0%,#372E52 58%,#4A3C6B 100%);
+  box-shadow:0 14px 30px rgba(45,35,72,.20);transition:transform .16s ease}
+.dalbit:active{transform:scale(.99)}
+.dalbit .db-stars{position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:radial-gradient(1.5px 1.5px at 16% 24%,#FFE9BC 99%,transparent),
+    radial-gradient(1.2px 1.2px at 74% 16%,#FFF3D8 99%,transparent),
+    radial-gradient(1.3px 1.3px at 90% 60%,#FFE9BC 99%,transparent),
+    radial-gradient(1px 1px at 38% 82%,#FFF3D8 99%,transparent),
+    radial-gradient(1.1px 1.1px at 60% 46%,#FFE9BC 99%,transparent)}
+.dalbit .db-top{display:flex;align-items:center;justify-content:space-between;gap:8px;position:relative}
+.dalbit .db-kicker{font-size:9px;letter-spacing:.2em;color:#E9CE95}
+.dalbit .db-moon{font-size:15px;filter:drop-shadow(0 0 7px rgba(247,214,142,.65))}
+.dalbit .db-title{display:block;position:relative;margin-top:7px;font-family:"Jua",sans-serif;font-size:16px;font-weight:400;line-height:1.4;color:#FFF8EC}
+.dalbit .db-desc{display:block;position:relative;margin-top:4px;font-size:11.5px;line-height:1.55;color:rgba(255,247,232,.72)}
+.dalbit .db-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;position:relative}
+.dalbit .db-price{font-size:11px;color:rgba(255,247,232,.78)}
+.dalbit .db-price b{font-family:"Jua",sans-serif;font-size:15px;font-weight:400;color:#FFD98C;margin-left:3px}
+.dalbit .db-go{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;letter-spacing:-.01em;
+  color:#2A2240;background:linear-gradient(180deg,#FFE7B4,#F7CE83);border-radius:100px;padding:7px 13px;
+  box-shadow:0 4px 10px rgba(20,14,34,.28)}
+
 /* ── 하단 내비 ── */
 .nav{
   position:fixed;left:0;right:0;bottom:0;z-index:40;
@@ -529,15 +555,19 @@ small{font-size:12.5px}
       <div><b id="sumTotal">0원</b><span>누적 절약</span></div>
     </div>
 
+    <a class="dalbit" href="https://naver.me/FJOSEouG" target="_blank" rel="noopener noreferrer"
+       aria-label="아틀리에 달빛 스마트스토어에서 2027 만년형 가계부·플래너 7종 풀세트 오픈특가 4,900원 보러가기">
+      <span class="db-stars" aria-hidden="true"></span>
+      <span class="db-top"><span class="db-kicker">ATELIER DALBIT · 스마트스토어</span><span class="db-moon" aria-hidden="true">🌙</span></span>
+      <span class="db-title">2027 만년형 가계부·플래너 7종 풀세트</span>
+      <span class="db-desc">모은 돈, 이제 기록으로 — 표지부터 12개월 가계부·습관 트래커까지 7종</span>
+      <span class="db-foot"><span class="db-price">오픈특가<b>4,900원</b></span><span class="db-go">보러가기 →</span></span>
+    </a>
+
     <div class="card cta" style="margin-top:16px">
       <span class="tag">단단콩의 디지털 상품</span>
       <h3>아낀 돈, 기록으로 이어 가기</h3>
-      <p>무지출로 모은 돈을 쓰임새 있게 관리하고 싶다면 — 제가 만든 가계부와 노션 대시보드를 봐 주세요.</p>
-      <a class="cta-row" href="https://www.latpeed.com/products/WmxTd" target="_blank" rel="noopener">
-        <span class="ce">📒</span>
-        <span class="cn"><b>2027 만년형 가계부·플래너 7종 풀세트</b><span>매일 쓰는 데일리·먼슬리·가계부 2027</span></span>
-        <span class="cp">5,000원</span><span class="ar">›</span>
-      </a>
+      <p>무지출로 모은 돈을 쓰임새 있게 관리하고 싶다면 — 제가 만든 노션 대시보드를 봐 주세요.</p>
       <a class="cta-row" href="https://www.latpeed.com/products/dc31H" target="_blank" rel="noopener">
         <span class="ce">🗂️</span>
         <span class="cn"><b>2027 N잡러·수익화 노션 대시보드</b><span>수입·체험단·루틴을 한 장에 정리</span></span>
@@ -606,6 +636,15 @@ small{font-size:12.5px}
       <h3>레벨 로드맵</h3>
       <div class="equiv" id="roadmap" style="margin-top:10px"></div>
     </div>
+
+    <a class="dalbit" href="https://naver.me/FJOSEouG" target="_blank" rel="noopener noreferrer"
+       aria-label="아틀리에 달빛 스마트스토어에서 2027 만년형 가계부·플래너 7종 풀세트 오픈특가 4,900원 보러가기">
+      <span class="db-stars" aria-hidden="true"></span>
+      <span class="db-top"><span class="db-kicker">ATELIER DALBIT · 스마트스토어</span><span class="db-moon" aria-hidden="true">🌙</span></span>
+      <span class="db-title">2027 만년형 가계부·플래너 7종 풀세트</span>
+      <span class="db-desc">이번 달 아낀 돈을 눈으로 보고 싶다면 — 매일 한 장으로 정리하는 7종</span>
+      <span class="db-foot"><span class="db-price">오픈특가<b>4,900원</b></span><span class="db-go">보러가기 →</span></span>
+    </a>
     <p class="foot">레벨은 누적 절약 금액으로 올라가요.<br>금액을 크게 잡아도, 작게 잡아도 다 내 기록이에요.</p>
   </section>
 
